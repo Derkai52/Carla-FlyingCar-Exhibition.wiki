@@ -49,3 +49,6 @@
 ## 8、添加调用接口
 ![设置车辆属性.png](https://github.com/Derkai52/Carla-FlyingCar-Exhibition/blob/main/doc_images/21.png)
 ![设置车辆属性.png](https://github.com/Derkai52/Carla-FlyingCar-Exhibition/blob/main/doc_images/22.png)
+
+## 启动Carla服务器
+点击 `运行` 按钮，稍等片刻即可运行
