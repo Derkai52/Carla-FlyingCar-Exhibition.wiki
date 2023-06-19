@@ -52,3 +52,4 @@
 
 ## 启动Carla服务器
 点击 `运行` 按钮，稍等片刻即可运行
+![设置车辆属性.png](https://github.com/Derkai52/Carla-FlyingCar-Exhibition/blob/main/doc_images/ue_run.png)
